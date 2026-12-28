@@ -62,7 +62,7 @@ importers:
         version: link:../mcp-server
       ai:
         specifier: ^5.0.0
-        version: 5.0.301(zod@3.25.76)
+        version: 5.0.303(zod@3.25.76)
     devDependencies:
       '@types/node':
         specifier: ^20.0.0
@@ -133,8 +133,8 @@ packages:
   '@adobe/css-tools@4.4.4':
     resolution: {integrity: sha512-Elp+iwUx5rN5+Y8xLt5/GRoG20WGoDCQ/1Fb+1LiGtvwbDavuSk0jhD/eZdckHAuzcDzccnkv+rEjyWfRx18gg==}
 
-  '@ai-sdk/gateway@2.0.192':
-    resolution: {integrity: sha512-7lymsFKNcuqVBaJU9W5snRRGxbSp7kMSYq1tsDvaNnC0mkTpNNzD1QQD20sUgGVK88aaDtLBI7YBD2UNk29koA==}
+  '@ai-sdk/gateway@2.0.194':
+    resolution: {integrity: sha512-No1jnYTMW8MPnrRNeyIJrmPK7RmGMj3uE8fdb2QfQcB4hFNxY02cCZd8Oly+S4nr7fl1fX8piA97xK7OIpkqjA==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -894,8 +894,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  ai@5.0.301:
-    resolution: {integrity: sha512-SvhBVQPuOr2Fi5zZNkBFK4LvZIsYS4Ll1ESUJbP1/SagSI3rIrou/yyJDJ25fOJpsE9B/YGScPatqvoNfjPFdw==}
+  ai@5.0.303:
+    resolution: {integrity: sha512-DeV69Ogx1hMgI/m5fAXu+MvvPaQHp16AI9m3YgS1cwyjuN34VHod9CvKmHDDOBlTpRvefOSkt0bKXeERs7Rg9g==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -1800,7 +1800,7 @@ snapshots:
 
   '@adobe/css-tools@4.4.4': {}
 
-  '@ai-sdk/gateway@2.0.192(zod@3.25.76)':
+  '@ai-sdk/gateway@2.0.194(zod@3.25.76)':
     dependencies:
       '@ai-sdk/provider': 2.0.5
       '@ai-sdk/provider-utils': 3.0.48(zod@3.25.76)
@@ -2418,9 +2418,9 @@ snapshots:
 
   acorn@8.16.0: {}
 
-  ai@5.0.301(zod@3.25.76):
+  ai@5.0.303(zod@3.25.76):
     dependencies:
-      '@ai-sdk/gateway': 2.0.192(zod@3.25.76)
+      '@ai-sdk/gateway': 2.0.194(zod@3.25.76)
       '@ai-sdk/provider': 2.0.5
       '@ai-sdk/provider-utils': 3.0.48(zod@3.25.76)
       '@opentelemetry/api': 1.9.0
